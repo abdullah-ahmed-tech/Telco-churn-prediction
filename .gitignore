@@ -1,0 +1,7 @@
+venv/
+data/raw/
+data/processed/
+pycache/
+*.pyc
+.ipynb_checkpoints
+.DS_Store

@@ -1,0 +1,30 @@
+Model: Logistic Regression
+  Accuracy:  0.7204
+  Precision: 0.4828
+  Recall:    0.7487
+  F1-score:  0.5870
+  ROC-AUC:   0.8103
+  Confusion Matrix:
+[[735 300]
+ [ 94 280]]
+
+Model: Random Forest
+  Accuracy:  0.6998
+  Precision: 0.4497
+  Recall:    0.5856
+  F1-score:  0.5087
+  ROC-AUC:   0.7486
+  Confusion Matrix:
+[[767 268]
+ [155 219]]
+
+Model: XGBoost
+  Accuracy:  0.7097
+  Precision: 0.4681
+  Recall:    0.6872
+  F1-score:  0.5569
+  ROC-AUC:   0.7805
+  Confusion Matrix:
+[[743 292]
+ [117 257]]
+
